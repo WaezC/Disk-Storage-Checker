@@ -8,6 +8,7 @@ Storage Checker is a Java application built using Java in IntelliJ IDEA. When th
 - Used storage space
 - Free storage space
 - Drive type
+- Refresh button to refresh drives
 
 ## Screenshots
 
