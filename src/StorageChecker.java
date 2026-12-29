@@ -7,8 +7,8 @@ import java.awt.*;
 
 public class StorageChecker {
 
-    static JFrame frame;
-    static JPanel driveList;
+    static JFrame frame; //Creates the main window
+    static JPanel driveList; //Creates panel to hold list of drives
 
     public static void main(String[] args) {
 
