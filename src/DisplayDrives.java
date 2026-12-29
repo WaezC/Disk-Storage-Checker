@@ -8,8 +8,8 @@ public class DisplayDrives {
 
     static void displayDrives() {
 
-        StorageManager.driveList.removeAll(); //Clears the drive panel so it does not duplicate the drives
-        StorageManager.driveList.setBackground(new Color(24, 34, 51));
+        StorageChecker.driveList.removeAll(); //Clears the drive panel so it does not duplicate the drives
+        StorageChecker.driveList.setBackground(new Color(24, 34, 51));
 
         FileSystemView fsv = FileSystemView.getFileSystemView(); //Returns the type of drive
 
@@ -66,8 +66,8 @@ public class DisplayDrives {
               drivePanel.add(Box.createRigidArea(new Dimension(0, 15))); //Adds a gap above progress bar
               drivePanel.add(progressBar);
 
-              StorageManager.driveList.add(drivePanel);
-              StorageManager.driveList.add(Box.createRigidArea(new Dimension(0, 15)));
+              StorageChecker.driveList.add(drivePanel);
+              StorageChecker.driveList.add(Box.createRigidArea(new Dimension(0, 15)));
           }
         }
 
