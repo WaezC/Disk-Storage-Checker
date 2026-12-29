@@ -71,5 +71,7 @@ public class DisplayDrives {
           }
         }
 
+        StorageChecker.driveList.revalidate(); //Updates the drives panel after adding or removing drives
+        StorageChecker.driveList.repaint(); //Refreshes the drive list
     }
 }
