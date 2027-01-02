@@ -18,7 +18,7 @@ Storage Checker is a Java application built using Java in IntelliJ IDEA. When th
 
 1.  Clone or download this repository.
 2.  Open the project in IntelliJ IDEA.
-3.  Make sure Java 21 is installed.
+3.  Make sure Java 21 or later is installed.
 4.  Run **StorageChecker.java** to launch the application.
 
 ## Future Improvements
@@ -26,3 +26,4 @@ Storage Checker is a Java application built using Java in IntelliJ IDEA. When th
 -   Make it so it automatically refreshes drive information every 30s.
 -   Add colour change to percentage bars to warn about remaining storage (e.g. blue percentage bar when storage is less than 70% full and red percentage bar when storage is more that 70% full).
 -   Improve the GUI.
+-   Clean the code up to make it much more simple.
